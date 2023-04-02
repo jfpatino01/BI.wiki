@@ -1,5 +1,19 @@
-# Documento
+## Documento de Resultados
+Este link los redigira al primer entregable de la Etapa 1. Este es un documento PDF dentro del cual podran encontrar las areas de:
+* Entendimiento del negocio y enfoque analítico
+* Entendimiento y preparación de los datos.
+* Modelado y evaluación
+* Resultados
+* Trabajo en Equipo
 
-# [Datos](https://github.com/jfpatino01/BI/tree/main/Archivos)
+## Codigo de Solución
+Jupyter Notebook ejecutado en el cual se desarollo el ejercicio
 
-# Repositorio
+## [Datos](https://github.com/jfpatino01/BI/tree/main/Archivos)
+En el link podran encontrar los siguientes documentos:
+* Diccionario de Datos
+* Datos de Tuits sobre Peliculas Etiquetados
+* Datos de Tuits sobre Peliculas No Etiquetados (Prueba)
+
+## Repositorio
+El ultimo entregable es este mismo wiki de Github, dentro del cual estan los demás entregables.
