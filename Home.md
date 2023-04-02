@@ -1,3 +1,9 @@
-Welcome to the BI wiki!
-Por el momento encontraran información sobre la primera etapa del primer proyecto de BI.
-Pronto se ira agregando más.
+Bienvenidos al la Wiki del _Grupo Paella_ de la clase de Inteligencia de Negocio
+
+Conformada por:
+* Juan Felipe Patiño
+* Juan Ricardo Diaz
+
+# Entregas
+
+## [Etapa 1](https://github.com/jfpatino01/BI/wiki/Etapa-1)
