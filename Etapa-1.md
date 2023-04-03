@@ -9,7 +9,7 @@ Este link los redigira al primer entregable de la Etapa 1. Este es un documento 
 ## [Codigo de Solución](https://github.com/jfpatino01/BI/blob/main/Etapa%201/Proyecto_1.ipynb)
 Jupyter Notebook ejecutado en el cual se desarollo el ejercicio
 
-## Video
+## [Video](https://youtu.be/ealQ1Q3mWTI)
 Link del video en youtube el cual también se subio al respectivo padlet.
 
 ## [Datos](https://github.com/jfpatino01/BI/tree/main/Etapa%201/Archivos)
