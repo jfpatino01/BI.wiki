@@ -6,7 +6,7 @@ Este link los redigira al primer entregable de la Etapa 1. Este es un documento 
 * Resultados
 * Trabajo en Equipo
 
-## Codigo de Solución
+## [Codigo de Solución] (https://github.com/jfpatino01/BI/blob/main/Etapa%201/Proyecto_1.ipynb)
 Jupyter Notebook ejecutado en el cual se desarollo el ejercicio
 
 ## Video
