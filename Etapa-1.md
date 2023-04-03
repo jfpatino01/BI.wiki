@@ -9,7 +9,7 @@ Este link los redigira al primer entregable de la Etapa 1. Este es un documento 
 ## Codigo de Solución
 Jupyter Notebook ejecutado en el cual se desarollo el ejercicio
 
-## [Datos](https://github.com/jfpatino01/BI/tree/main/Archivos)
+## [Datos](https://github.com/jfpatino01/BI/tree/main/Etapa%201/Archivos)
 En el link podran encontrar los siguientes documentos:
 * Diccionario de Datos
 * Datos de Tuits sobre Peliculas Etiquetados
