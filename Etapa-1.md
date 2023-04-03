@@ -9,6 +9,8 @@ Este link los redigira al primer entregable de la Etapa 1. Este es un documento 
 ## Codigo de Solución
 Jupyter Notebook ejecutado en el cual se desarollo el ejercicio
 
+## Video
+
 ## [Datos](https://github.com/jfpatino01/BI/tree/main/Etapa%201/Archivos)
 En el link podran encontrar los siguientes documentos:
 * Diccionario de Datos
