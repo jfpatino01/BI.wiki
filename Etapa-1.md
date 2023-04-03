@@ -10,6 +10,7 @@ Este link los redigira al primer entregable de la Etapa 1. Este es un documento 
 Jupyter Notebook ejecutado en el cual se desarollo el ejercicio
 
 ## Video
+Link del video en youtube el cual también se subio al respectivo padlet.
 
 ## [Datos](https://github.com/jfpatino01/BI/tree/main/Etapa%201/Archivos)
 En el link podran encontrar los siguientes documentos:
