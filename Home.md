@@ -7,3 +7,5 @@ Conformada por:
 # Entregas
 
 ## [Etapa 1](https://github.com/jfpatino01/BI/wiki/Etapa-1)
+
+## [Etapa 2](https://github.com/jfpatino01/BI/wiki/Etapa-2)
