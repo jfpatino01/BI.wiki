@@ -5,13 +5,11 @@ Este link los redirija al primer entregable de la Etapa 2. Este es un documento 
 * Resultados
 * Trabajo en Equipo
 
-
-[4.2. División de puntuación](https://docs.google.com/document/d/1JW35A-dJVi9RLV7NHc_FabnVQeqi3HxZcQbWEGmMskE/edit#heading=h.4s0vz2odbo4s)
-
 ## [Codigo de Solución](https://github.com/jfpatino01/BI/tree/main/Etapa%202)
-
+En este podran encontrar los archivos de codigo por los cuales se despliega la aplicación en el localhost. Además, se encuentra el codigo utilizado para la construcción del Pipeline, basado en la entrega de la etapa anterior
 
 ## [Video]
+Link del video en YouTube el cual también se subió al respectivo padlet.
 
 ## [Datos](https://github.com/jfpatino01/BI/tree/main/Etapa%201/Archivos)
 
